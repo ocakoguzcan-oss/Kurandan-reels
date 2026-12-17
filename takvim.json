@@ -38,7 +38,8 @@
     "takas_yapilabilir_gunler": [
       "sali",
       "persembe"
-    ]
+    ],
+    "hikaye": "Her Reels'ten 5 dk sonra paylasilan gonderinin KENDISI hikayeye eklenir; ayri hikaye videosu yapma. API desteklemedigi icin telefona animsatici kurulur (Reels saati + 5 dk)."
   },
   "kayitlar": [
     {
@@ -138,13 +139,6 @@
       "konu": "Kurandan Ai ezan vakti tanıtımı (Oğuz ve Enes, 3D)",
       "video": "videos/2026-12-17_ezan-vakti-tanitim.mp4",
       "metricool_id": 472070285
-    },
-    {
-      "tarih": "2026-12-17T11:05",
-      "tip": "otomatik",
-      "konu": "Hikâye: Ezan vakti tanıtımı (58 sn)",
-      "video": "videos/2026-12-17_ezan-vakti-tanitim_hikaye.mp4",
-      "metricool_id": 472070327
     }
   ],
   "takaslar": [
